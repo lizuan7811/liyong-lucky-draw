@@ -6,7 +6,7 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 /**
- * @description: TODO
+ * 使用者 entity，含角色（USER / ADMIN）。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 08:02

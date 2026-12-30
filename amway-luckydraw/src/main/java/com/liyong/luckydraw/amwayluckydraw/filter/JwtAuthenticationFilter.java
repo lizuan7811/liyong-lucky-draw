@@ -16,7 +16,7 @@ import org.springframework.web.filter.OncePerRequestFilter;
 import java.io.IOException;
 
 /**
- * @description: TODO
+ * JWT 認證 filter：解析 Bearer token 並設定 SecurityContext。
  * @author: Lizuan
  * @date: 2026/12/20
  * @time: 下午 06:22

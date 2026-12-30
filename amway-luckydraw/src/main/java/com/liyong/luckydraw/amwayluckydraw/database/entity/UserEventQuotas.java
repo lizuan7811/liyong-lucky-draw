@@ -6,7 +6,7 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 /**
- * @description: TODO
+ * 使用者在活動中的剩餘抽獎額度 entity。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 08:11

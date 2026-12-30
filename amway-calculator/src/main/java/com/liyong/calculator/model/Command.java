@@ -3,7 +3,7 @@ package com.liyong.calculator.model;
 import java.math.BigDecimal;
 
 /**
- * @description: TODO
+ * 計算機命令介面：封裝一次運算，支援 execute / undo。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 02:09

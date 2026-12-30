@@ -18,7 +18,7 @@ public class CalculatorStarter {
 
     public static void main(String[] args) {
         CalculateInvoker invoker = new CalculateInvoker();
-        IO.println("Calculator ready. Enter expression (e.g. 123+134, +123) or /undo, /redo, /clear, /exit.");
+        System.out.println("Calculator ready. Enter expression (e.g. 123+134, +123) or /undo, /redo, /clear, /exit.");
         try (BufferedReader br = new BufferedReader(
                 new InputStreamReader(System.in, StandardCharsets.UTF_8))) {
             String input;

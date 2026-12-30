@@ -6,7 +6,7 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 /**
- * @description: TODO
+ * 活動獎品 entity：庫存與萬分比機率（probability_bp）。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 08:07

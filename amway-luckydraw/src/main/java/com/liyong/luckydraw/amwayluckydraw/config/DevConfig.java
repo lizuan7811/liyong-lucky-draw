@@ -11,7 +11,7 @@ import org.springframework.stereotype.Component;
 import java.time.LocalDateTime;
 
 /**
- * @description: TODO
+ * dev profile 專用：啟動時 seed 本機測試帳號（user / admin）。
  * @author: Lizuan
  * @date: 2026/12/20
  * @time: 下午 10:52

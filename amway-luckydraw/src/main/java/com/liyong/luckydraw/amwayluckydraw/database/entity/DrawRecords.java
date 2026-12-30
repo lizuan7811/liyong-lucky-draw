@@ -6,7 +6,7 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 /**
- * @description: TODO
+ * 抽獎紀錄 entity，含 idempotency key 與 draw_index 唯一約束。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 08:13

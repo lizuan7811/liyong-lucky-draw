@@ -1,13 +1,14 @@
 # Calculator
 
-採用 Command Pattern 實作、支援 Undo / Redo 的計算機模組，屬於 `liyong-amway-work` Java 作業的一部分。
+採用 Command Pattern 實作、支援 Undo / Redo 的計算機模組，屬於 `liyong-lucky-draw` 的附屬模組。
 
 ## 概述
 - 將運算封裝為 Command 物件，讓狀態轉移明確且可還原。
 - 維護 Undo 與 Redo 歷史紀錄，支援前後步進操作。
 
 ## 使用與測試
-- 依專案的建置工具執行編譯與單元測試（填入實際模組或測試指令）。
+- 測試（在 repo 根目錄執行）：`mvn -pl amway-calculator test`
+- 執行：`mvn -pl amway-calculator compile` 後 `java -cp amway-calculator/target/classes com.liyong.calculator.CalculatorStarter`，輸入如 `123+134`，支援 `/undo`、`/redo`、`/clear`、`/exit`。
 - 涵蓋基本運算、邊界條件（例如除以零）與 Undo / Redo 堆疊行為。
 
 ## 設計重點

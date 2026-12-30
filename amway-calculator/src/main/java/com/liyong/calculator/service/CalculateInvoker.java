@@ -9,7 +9,7 @@ import com.liyong.calculator.model.CalcContext;
 import com.liyong.calculator.model.Command;
 
 /**
- * @description: TODO
+ * 計算機命令執行器：維護 undo / redo 歷史堆疊。
  * @author: Lizuan
  * @date: 2026/12/19
  * @time: 下午 02:14

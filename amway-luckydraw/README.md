@@ -5,7 +5,7 @@
 
 ## 技術
 
-- Java 27、Spring Boot、Spring Security + JWT
+- Java 21、Spring Boot、Spring Security + JWT
 - PostgreSQL（一致性來源）
 - 本地測試環境：Kubernetes（RKE2），應用 stateless，可水平擴展
 - API 文件：OpenAPI / Swagger UI
@@ -14,7 +14,7 @@
 
 ## 本機快速啟動
 
-前置：JDK 27、PostgreSQL、Maven（或使用專案的 mvnw）。
+前置：JDK 21、PostgreSQL、Maven（或使用專案的 mvnw）。
 
 1. 建立資料庫，依序執行 [Schema.sql](ddl/Schema.sql)、[Insert.sql](ddl/Insert.sql)。
 2. 複製環境變數範例並填入自己的值：

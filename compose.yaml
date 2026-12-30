@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: luckydraw
+      POSTGRES_USER: luckydraw
+      POSTGRES_PASSWORD: luckydraw-local-only
+    volumes:
+      - ./amway-luckydraw/ddl/Schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./amway-luckydraw/ddl/Insert.sql:/docker-entrypoint-initdb.d/02-insert.sql:ro
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U luckydraw -d luckydraw"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SERVER_PORT: "9099"
+      DB_URL: jdbc:postgresql://db:5432/luckydraw
+      DB_USERNAME: luckydraw
+      DB_PASSWORD: luckydraw-local-only
+      # Local demo only. Override with a real secret outside local development.
+      JWT_SECRET: local-demo-secret-change-me-please-32chars
+      SPRING_PROFILES_ACTIVE: dev
+    ports:
+      - "9099:9099"
+
+volumes:
+  db-data:
