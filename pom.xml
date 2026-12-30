@@ -9,11 +9,11 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.liyong</groupId>
-    <artifactId>amway-work</artifactId>
+    <artifactId>liyong-lucky-draw</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
-    <name>amway-work</name>
-    <description>amway-work</description>
+    <name>liyong-lucky-draw</name>
+    <description>liyong-lucky-draw</description>
     <url/>
     <licenses>
         <license/>
@@ -22,8 +22,8 @@
         <developer/>
     </developers>
     <modules>
-        <module>amway-calculator</module>
-        <module>amway-luckydraw</module>
+        <module>calculator</module>
+        <module>lucky-draw</module>
     </modules>
     <properties>
         <java.version>21</java.version>

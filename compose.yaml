@@ -6,8 +6,8 @@ services:
       POSTGRES_USER: luckydraw
       POSTGRES_PASSWORD: luckydraw-local-only
     volumes:
-      - ./amway-luckydraw/ddl/Schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
-      - ./amway-luckydraw/ddl/Insert.sql:/docker-entrypoint-initdb.d/02-insert.sql:ro
+      - ./lucky-draw/ddl/Schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./lucky-draw/ddl/Insert.sql:/docker-entrypoint-initdb.d/02-insert.sql:ro
       - db-data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U luckydraw -d luckydraw"]

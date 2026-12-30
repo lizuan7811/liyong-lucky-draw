@@ -1,0 +1,43 @@
+package com.liyong.luckydraw.amwayluckydraw.database.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.time.LocalDateTime;
+
+/**
+ * 抽獎活動 entity，含每人次數上限與活動期間。
+ * @author: Lizuan
+ * @date: 2026/12/19
+ * @time: 下午 08:02
+ **/
+@Entity
+@Table(name = "events")
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
+public class Events {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name="id")
+    private Long id;
+
+    @Column(name="name")
+    private String name;
+
+    @Column(name="max_draws_per_user")
+    private Integer maxDrawsPerUser;
+
+    @Column(name="start_at")
+    private LocalDateTime startAt;
+
+    @Column(name="end_at")
+    private LocalDateTime endAt;
+
+    @Column(name="created_at")
+    private LocalDateTime createdAt;
+
+    @Column(name="updated_at")
+    private LocalDateTime updatedAt;
+}

@@ -8,8 +8,8 @@ Java 後端練習專案，包含兩個模組：電商轉盤抽獎 REST API（Spr
 
 | 模組 | 內容 |
 |---|---|
-| `amway-luckydraw` | 抽獎 API：3 種獎品各有庫存與中獎機率（含銘謝惠顧合計 100%），支援單次／多次抽獎、防重複、防超抽、每人次數上限、獎品動態配置、JWT 權限分級（USER / ADMIN） |
-| `amway-calculator` | CLI 計算機：Command Pattern + Factory，undo / redo 雙堆疊，BigDecimal 精度至小數第六位 |
+| `lucky-draw` | 抽獎 API：3 種獎品各有庫存與中獎機率（含銘謝惠顧合計 100%），支援單次／多次抽獎、防重複、防超抽、每人次數上限、獎品動態配置、JWT 權限分級（USER / ADMIN） |
+| `calculator` | CLI 計算機：Command Pattern + Factory，undo / redo 雙堆疊，BigDecimal 精度至小數第六位 |
 
 ## 架構分層（抽獎模組）
 
@@ -43,13 +43,13 @@ docker compose up --build
 啟動後開啟 `http://localhost:9099/swagger-ui.html`。
 測試帳號（僅本機）：`user / user123`（USER）、`admin / admin123`（ADMIN）。
 
-不用 Docker 的跑法見 [amway-luckydraw/README.md](amway-luckydraw/README.md)。
+不用 Docker 的跑法見 [lucky-draw/README.md](lucky-draw/README.md)。
 
 計算機：
 
 ```bash
-mvn -pl amway-calculator compile
-java -cp amway-calculator/target/classes com.liyong.calculator.CalculatorStarter
+mvn -pl calculator compile
+java -cp calculator/target/classes com.liyong.calculator.CalculatorStarter
 ```
 
 ## 怎麼測
@@ -58,7 +58,7 @@ java -cp amway-calculator/target/classes com.liyong.calculator.CalculatorStarter
 mvn test
 ```
 
-涵蓋：機率區間落點與邊界、獎品抽完落入銘謝惠顧、次數上限、冪等重送、計算機運算與 undo / redo 堆疊行為。`AmwayLuckydrawApplicationTests.contextLoads` 需要可連線的 PostgreSQL 與環境變數（見 `amway-luckydraw/.env.example`）；CI 執行其餘單元測試。
+涵蓋：機率區間落點與邊界、獎品抽完落入銘謝惠顧、次數上限、冪等重送、計算機運算與 undo / redo 堆疊行為。`AmwayLuckydrawApplicationTests.contextLoads` 需要可連線的 PostgreSQL 與環境變數（見 `lucky-draw/.env.example`）；CI 執行其餘單元測試。
 
 ## 已知限制
 
